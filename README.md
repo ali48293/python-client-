@@ -1,6 +1,6 @@
 # OpenWeather Service Client
 
-A minimal Python client for the [OpenWeather API](https://openweathermap.org/api), built as part of an assessment for a Lead Python Developer role.
+A minimal Python client for the [OpenWeather API](https://openweathermap.org/api)
 
 The client supports:
 - Fetching **current weather** by city.
