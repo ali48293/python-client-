@@ -15,7 +15,6 @@ Code is fully type-checked with `mypy --strict` and linted with [`wemake-python-
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/<your-username>/service-client.git
 cd service-client
 python3 -m venv env
 source env/bin/activate
